@@ -190,14 +190,16 @@ Open the PBIX in Power BI Desktop to explore the interactive report, or view the
 
 Scheduled refresh and alerts, role-based security, predictive retention and customer value modeling, and marketing attribution using appropriate spend data.
 
-## 👤 Author
+## Author
 
-**Muhammed Irshad**  
-Data Analyst | Business Intelligence | Power BI | SQL | Python
-🌐 Portfolio: irshad480.github.io
-💼 LinkedIn: Muhammed Irshad M K
-🐙 GitHub: irshad480
-✉️ Email: muhd.irshad.mk@gmail.com
----
+**Muhammed Irshad M K**  
+Data Analytics | Business Intelligence
+
+| | Contact details |
+|---|---|
+| 🌐 **Portfolio** | [irshad480.github.io](https://irshad480.github.io/) |
+| 💼 **LinkedIn** | [Muhammed Irshad M K](https://www.linkedin.com/in/muhammed-irshad-b21523360) |
+| 🐙 **GitHub** | [irshad480](https://github.com/irshad480) |
+| ✉️ **Email** | [muhd.irshad.mk@gmail.com](mailto:muhd.irshad.mk@gmail.com) |
 
 <p align="center"><strong>Measure. Diagnose. Act.</strong></p>
