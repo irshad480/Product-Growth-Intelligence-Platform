@@ -194,7 +194,10 @@ Scheduled refresh and alerts, role-based security, predictive retention and cust
 
 **Muhammed Irshad**  
 Data Analyst | Business Intelligence | Power BI | SQL | Python
-
+🌐 Portfolio: irshad480.github.io
+💼 LinkedIn: Muhammed Irshad M K
+🐙 GitHub: irshad480
+✉️ Email: muhd.irshad.mk@gmail.com
 ---
 
 <p align="center"><strong>Measure. Diagnose. Act.</strong></p>
